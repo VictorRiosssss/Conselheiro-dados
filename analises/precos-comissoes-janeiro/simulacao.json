@@ -1,0 +1,162 @@
+{
+  "premissas_e_fontes": {
+    "fontes": {
+      "reajuste_e_faixas": "Proposta direta de Victor no Telegram: sistema +15%; vendedor 3%,4%,5%,6% conforme sobrepreço.",
+      "custo_produto": "Diagnóstico inicial de 10 a 12/11/2026: custo do produto cerca de 49% da receita. Referência ilustrativa, não custo auditado deste projeto.",
+      "outras_comissoes": "contexto/empresa.md: gerente 2%, Victor 1,5%, supervisor de montagem 1%, técnico 1%."
+    },
+    "base_hipotetica": "100000",
+    "custo_pct_base_hipotese": "0.49",
+    "outras_comissoes_pct": {
+      "gerente_comercial": "0.02",
+      "Victor": "0.015",
+      "supervisor_montagem": "0.01",
+      "tecnico": "0.01"
+    },
+    "outros_total_pct": "0.055",
+    "reajuste": "0.15",
+    "premissas": [
+      "Comissão sobre valor integral da venda, não só sobre acréscimo.",
+      "Preço atualmente praticado igual ao sistema atual apenas para o exemplo.",
+      "Mesmo projeto e custo nominal de produto constante após reajuste; não aplicar 49% sobre receita futura.",
+      "Demais comissões mantidas sobre novo valor vendido.",
+      "Sem impostos, despesas fixas, encargos/reflexos adicionais de comissões, taxas financeiras, inflação de custos ou efeito de volume. Não é previsão de lucro líquido.",
+      "Cortes 10% e 20% sobrepostos no texto original. Cenários principais usam 15% e 25% para evitar a ambiguidade; alternativas calculam cada alíquota nos pontos de corte.",
+      "Nenhuma alteração em sistemas da empresa."
+    ]
+  },
+  "atual": {
+    "preco": "100000",
+    "custo_produto": "49000.00",
+    "pct_vendedor": "0.03",
+    "comissao_vendedor": "3000.00",
+    "outras_comissoes": "5500.000",
+    "total_comissoes": "8500.000",
+    "saldo_antes_impostos_fixos_encargos_adicionais": "42500.000",
+    "margem_saldo_pct": "42.500"
+  },
+  "sistema_novo": "115000.00",
+  "cenarios": [
+    {
+      "preco": "115000.00",
+      "custo_produto": "49000.00",
+      "pct_vendedor": "0.03",
+      "comissao_vendedor": "3450.0000",
+      "outras_comissoes": "6325.00000",
+      "total_comissoes": "9775.00000",
+      "saldo_antes_impostos_fixos_encargos_adicionais": "56225.00000",
+      "margem_saldo_pct": "48.89130434782608695652173913",
+      "cenario": "Só reajuste do sistema",
+      "acrescimo_sobre_sistema_novo_pct": "0",
+      "aumento_preco_vs_base_pct": "15.00",
+      "ganho_saldo_vs_atual": "13725.00000",
+      "ganho_margem_pp": "6.39130434782608695652173913",
+      "custo_comissao_extra_vs_3pct_mesmo_preco": "0.0000"
+    },
+    {
+      "preco": "132250.0000",
+      "custo_produto": "49000.00",
+      "pct_vendedor": "0.04",
+      "comissao_vendedor": "5290.000000",
+      "outras_comissoes": "7273.7500000",
+      "total_comissoes": "12563.7500000",
+      "saldo_antes_impostos_fixos_encargos_adicionais": "70686.2500000",
+      "margem_saldo_pct": "53.44896030245746691871455577",
+      "cenario": "Exemplo na faixa de 4%",
+      "acrescimo_sobre_sistema_novo_pct": "15.00",
+      "aumento_preco_vs_base_pct": "32.2500",
+      "ganho_saldo_vs_atual": "28186.2500000",
+      "ganho_margem_pp": "10.94896030245746691871455577",
+      "custo_comissao_extra_vs_3pct_mesmo_preco": "1322.500000"
+    },
+    {
+      "preco": "143750.0000",
+      "custo_produto": "49000.00",
+      "pct_vendedor": "0.05",
+      "comissao_vendedor": "7187.500000",
+      "outras_comissoes": "7906.2500000",
+      "total_comissoes": "15093.7500000",
+      "saldo_antes_impostos_fixos_encargos_adicionais": "79656.2500000",
+      "margem_saldo_pct": "55.41304347826086956521739130",
+      "cenario": "Exemplo na faixa de 5%",
+      "acrescimo_sobre_sistema_novo_pct": "25.00",
+      "aumento_preco_vs_base_pct": "43.7500",
+      "ganho_saldo_vs_atual": "37156.2500000",
+      "ganho_margem_pp": "12.91304347826086956521739130",
+      "custo_comissao_extra_vs_3pct_mesmo_preco": "2875.000000"
+    },
+    {
+      "preco": "149500.0000",
+      "custo_produto": "49000.00",
+      "pct_vendedor": "0.06",
+      "comissao_vendedor": "8970.000000",
+      "outras_comissoes": "8222.5000000",
+      "total_comissoes": "17192.5000000",
+      "saldo_antes_impostos_fixos_encargos_adicionais": "83307.5000000",
+      "margem_saldo_pct": "55.72408026755852842809364548",
+      "cenario": "A partir de 30%",
+      "acrescimo_sobre_sistema_novo_pct": "30.00",
+      "aumento_preco_vs_base_pct": "49.5000",
+      "ganho_saldo_vs_atual": "40807.5000000",
+      "ganho_margem_pp": "13.22408026755852842809364548",
+      "custo_comissao_extra_vs_3pct_mesmo_preco": "4485.000000"
+    }
+  ],
+  "alternativas_limites": [
+    {
+      "acrescimo_pct": "10.00",
+      "preco": "126500.0000",
+      "faixa_inferior": {
+        "preco": "126500.0000",
+        "custo_produto": "49000.00",
+        "pct_vendedor": "0.03",
+        "comissao_vendedor": "3795.000000",
+        "outras_comissoes": "6957.5000000",
+        "total_comissoes": "10752.5000000",
+        "saldo_antes_impostos_fixos_encargos_adicionais": "66747.5000000",
+        "margem_saldo_pct": "52.76482213438735177865612648"
+      },
+      "faixa_superior": {
+        "preco": "126500.0000",
+        "custo_produto": "49000.00",
+        "pct_vendedor": "0.04",
+        "comissao_vendedor": "5060.000000",
+        "outras_comissoes": "6957.5000000",
+        "total_comissoes": "12017.5000000",
+        "saldo_antes_impostos_fixos_encargos_adicionais": "65482.5000000",
+        "margem_saldo_pct": "51.76482213438735177865612648"
+      }
+    },
+    {
+      "acrescimo_pct": "20.00",
+      "preco": "138000.0000",
+      "faixa_inferior": {
+        "preco": "138000.0000",
+        "custo_produto": "49000.00",
+        "pct_vendedor": "0.04",
+        "comissao_vendedor": "5520.000000",
+        "outras_comissoes": "7590.0000000",
+        "total_comissoes": "13110.0000000",
+        "saldo_antes_impostos_fixos_encargos_adicionais": "75890.0000000",
+        "margem_saldo_pct": "54.99275362318840579710144928"
+      },
+      "faixa_superior": {
+        "preco": "138000.0000",
+        "custo_produto": "49000.00",
+        "pct_vendedor": "0.05",
+        "comissao_vendedor": "6900.000000",
+        "outras_comissoes": "7590.0000000",
+        "total_comissoes": "14490.0000000",
+        "saldo_antes_impostos_fixos_encargos_adicionais": "74510.0000000",
+        "margem_saldo_pct": "53.99275362318840579710144928"
+      }
+    }
+  ],
+  "degrau_exemplo": {
+    "preco_antes": "126500.0000",
+    "preco_depois": "126501.0000",
+    "comissao_antes": "3795.000000",
+    "comissao_depois": "5060.040000",
+    "variacao_saldo_empresa": "-1264.0950000"
+  }
+}

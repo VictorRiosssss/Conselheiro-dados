@@ -1,0 +1,21 @@
+Acesse o Pontta da Labplan com a minha sessão (somente leitura: não altere nada) e monte o
+relatório de fechamento de 2026-11 e do acumulado do ano, mais a posição de hoje (2026-12-02),
+em Markdown, com:
+
+1. DRE de 2026-11 e acumulado do ano (/api/dre?year=2026): receita bruta, impostos sobre
+   venda, custo do produto (matéria-prima e mão de obra separadas), margem de contribuição,
+   despesas fixas, resultado operacional, retiradas, despesas financeiras, resultado final.
+   Valores e % da receita.
+2. Receitas e despesas de 2026-11 por conta (/api/revenues/summary-totals e
+   /api/expenses/summary-totals, page=0 até acabar, size=100), agrupadas pelas contas-mãe
+   (/api/expense-account-parents?root=true&complete=true).
+3. Títulos vencidos hoje (/api/debit-securities-financial/delayed): total e lista por credor,
+   com valor, vencimento e dias de atraso. Destaque FGTS, impostos e energia.
+4. Vendas de 2026-11: quantidade, faturamento, ticket médio e mediano, as 5 maiores.
+5. Caixa de hoje e contas a pagar e a receber dos próximos 30 dias.
+
+No topo, uma tabela com os números-chave: faturamento, custo_produto_pct, margem_operacional_pct,
+despesas_fixas, resultado_final, retiradas, vencidos_total, vencidos_fgts, vencidos_impostos,
+vencidos_energia, ticket_mediano, caixa, a_pagar_30d, a_receber_30d.
+Não inclua o consórcio do Tiggo 7 (é pessoal do Victor). Diga a data e hora da extração.
+Salve como pontta-2026-11.md.

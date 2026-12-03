@@ -7,6 +7,7 @@ INSERT INTO "decisao" VALUES(1,'2026-11-12','rh','Equiparar salário de Nemuel a
 INSERT INTO "decisao" VALUES(2,'2026-11-12','rh','Substituir primeiro o PCP e depois o encarregado de produção','Victor relata dificuldades recorrentes de André no PCP e de Nattan na liderança da produção.',NULL,'Preparar e executar primeiro a substituição de André no PCP; depois, a substituição de Nattan como encarregado de produção.',NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "decisao" VALUES(3,'2026-11-16','rh','Adiar ajuste de Nemuel e planejar aumento para Nemuel e Evelyn após reajuste anual','Substitui o plano anterior de aumentar apenas Nemuel imediatamente para igualar ao salário de Evelyn.',NULL,'Não aumentar Nemuel agora; planejar aumento para ambos após o reajuste salarial do início do ano.','Victor quer evitar que o reajuste anual incida sobre o aumento que pretende conceder. Essa premissa depende de confirmação com o contador e a convenção aplicável.',NULL,NULL,NULL,NULL);
 INSERT INTO "decisao" VALUES(4,'2026-11-16','rh','Meta salarial aproximada de R$ 2.600 para Nemuel e Evelyn','Complementa o plano de aguardar o reajuste salarial do início do ano para aumentar ambos, sem alteração imediata da folha.',NULL,'Victor pretende levar Nemuel e Evelyn a aproximadamente R$ 2.600 mensais cada, mantendo o mesmo salário para ambos.',NULL,'Fonte: declaração direta de Victor. Valor-alvo aproximado: R$ 2.600 por pessoa. Não é salário vigente nem valor final aprovado para lançamento.',NULL,NULL,NULL);
+INSERT INTO "decisao" VALUES(5,'2026-12-02','comercial','Intenção de reajustar sistema e revisar comissões em janeiro','Victor pediu simulação do efeito sobre margem. Proposta ainda em análise; sem alteração dos sistemas.',NULL,'Pretende elevar o preço de sistema em 15% em janeiro e aplicar comissão de vendedor de 3%, 4%, 5% ou 6% conforme acréscimo sobre o novo sistema: até 10%, de 10% a 20%, de 20% a 30% e a partir de 30%. Limites exatos e base de incidência a formalizar.',NULL,'Parâmetros fornecidos por Victor. Simulação ilustrativa em analises/precos-comissoes-janeiro/simulacao.json; não estima lucro líquido sem impostos, despesas, encargos e custos atualizados.',NULL,NULL,NULL);
 CREATE TABLE memoria (
   id INTEGER PRIMARY KEY AUTOINCREMENT, tipo TEXT NOT NULL, texto TEXT NOT NULL,
   criada_em TEXT NOT NULL, ativa INTEGER NOT NULL DEFAULT 1);
@@ -56,7 +57,7 @@ DELETE FROM "sqlite_sequence";
 INSERT INTO "sqlite_sequence" VALUES('relatorio',2);
 INSERT INTO "sqlite_sequence" VALUES('memoria',10);
 INSERT INTO "sqlite_sequence" VALUES('pendencia',9);
-INSERT INTO "sqlite_sequence" VALUES('decisao',4);
+INSERT INTO "sqlite_sequence" VALUES('decisao',5);
 INSERT INTO "sqlite_sequence" VALUES('problema',3);
 INSERT INTO "sqlite_sequence" VALUES('numero',1);
 COMMIT;
